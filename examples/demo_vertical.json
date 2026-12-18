@@ -1,0 +1,31 @@
+{
+  "title": "Declarative Media Pipelines",
+  "aspect_ratio": "9:16",
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": "Stop hand-editing timelines in GUI tools when your video format is repeatable.",
+      "caption": "Treat video assembly like a deterministic build pipeline.",
+      "background_color": "#0F172A",
+      "accent_color": "#38BDF8",
+      "duration_sec": 3.0
+    },
+    {
+      "id": "pipeline",
+      "narration": "Define scenes once in JSON, synthesize aligned narration tracks, and generate word-wrapped subtitles automatically.",
+      "caption": "JSON storyboard -> TTS audio -> SRT & ASS captions -> FFmpeg graph.",
+      "background_color": "#111827",
+      "accent_color": "#34D399",
+      "duration_sec": 3.5
+    },
+    {
+      "id": "verify",
+      "narration": "Normalize loudness to broadcast targets, mux H.264 with faststart, and verify every stream with ffprobe.",
+      "caption": "EBU R128 loudnorm + H.264/AAC + automated ffprobe verification.",
+      "background_color": "#1E1B4B",
+      "accent_color": "#A78BFA",
+      "duration_sec": 3.0
+    }
+  ]
+}

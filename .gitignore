@@ -1,0 +1,26 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build and generated media artifacts
+build/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.srt
+*.ass
+
+# OS files
+.DS_Store
+Thumbs.db
